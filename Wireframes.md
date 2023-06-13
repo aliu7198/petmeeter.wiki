@@ -20,7 +20,7 @@
 ### Not Logged In
 ![image](https://github.com/aliu7198/petmeeter/assets/99924046/2054279c-ad86-416e-bae9-2c8b02169f88)
 
-### Logged in
+### Logged in - the version with the search bar appears on pages that don't already have a search bar on it (i.e. the user profile page)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/64c0240a-7807-4eaa-b439-7e7d702df23f)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/7683e2cd-dad3-4fa8-8bb4-155a25f7b4c3)
 
@@ -28,17 +28,17 @@
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/e0892801-614d-4597-9b23-445076855125)
 
 ## Sign Up
-![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/fa5aa893-9044-48a7-92ba-687f69bceb05)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/bdc85b04-cb57-4627-aeac-af9f23ed8529)
 
 ### With Errors:
-![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/7f954785-45c2-4bea-b026-00ab58050754)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/b084b36c-386d-4bda-b58f-6713d416e49b)
 
 ## Log In Page
-![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/c1d73beb-cd16-46d6-805e-b22e6832b707)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/7d227b84-d33a-4c4d-b75c-476cb512f4d6)
 - Fields are required and have required tooltip pop up
 
 ### With Errors:
-![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/878f011e-a1e6-4263-92ba-21132775ebb3)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/b110cb8b-b540-476f-98c7-c4332b5d8a9b)
 
 ## Log In Modal - Pulled up if log in from any page but landing page
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/69723189-27b9-415a-befb-c363fa7f88c5)
