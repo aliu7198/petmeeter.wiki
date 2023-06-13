@@ -26,6 +26,25 @@
 ## Footer
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/e0892801-614d-4597-9b23-445076855125)
 
+## Sign Up
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/fa5aa893-9044-48a7-92ba-687f69bceb05)
+
+### With Errors:
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/7f954785-45c2-4bea-b026-00ab58050754)
+
+## Log In Page
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/c1d73beb-cd16-46d6-805e-b22e6832b707)
+- Fields are required and have required tooltip pop up
+
+### With Errors:
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/878f011e-a1e6-4263-92ba-21132775ebb3)
+
+## Log In Modal - Pulled up if log in from any page but landing page
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/69723189-27b9-415a-befb-c363fa7f88c5)
+
+### With Errors:
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/aca8c534-fca4-4ed1-8871-0c45a2917925)
+
 ## Saved Searches
 
 ### Saved Searches Page
