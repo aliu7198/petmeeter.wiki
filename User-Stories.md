@@ -7,7 +7,7 @@
     - I would like the website to log me in upon successful completion of the sign-up form.
       - So that I can seamlessly access the site's functionality.
   - When I enter invalid data on the sign-up form:
-    - I would like the webiste to inform me of the validation sI failed to pass, and repopulate the form with my valid entries (except my password).
+    - I would like the webiste to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     - So that I can try again without needing to refill forms I entered valid data into.
 
 ## Log In
@@ -44,6 +44,57 @@
   - While on any page of the site:
     - I can log out of my account and be redirected to the landing page.
       - So that I can easily log out to keep my information secure.
+
+# Saved Searches
+
+## Create Search
+- As a logged in user, I want to be able to create and save searches with filters for animals that I am interested in.
+  - When I'm on the `/search` page:
+    - I can click the "Save Search" button to save the search to my saved searches list.
+      - So that I can keep track of searches that I've done and wish to continue using in the future.
+
+## View Searches
+- As a logged in user, I want to be able to view the searches that I've saved.
+  - When I'm on the `/user/search-alerts` page:
+    - I can view all the searches I've saved
+      - So that I can see previous searches that I've done and go back to them if needed.
+    - I can click the "Launch Search" button to go to the `/search/:searchId` page
+      - So that I can jump back in to a previous search that I've done and continue looking for an animal to adopt.
+
+## Update Searches
+- As a logged in user, I want to be able to update the searches that I've saved.
+  - When I'm on the `/user/search-alerts` page:
+    - I can click the "Edit" button to update the title of any search that I've saved.
+      - So that I can better organize my saved searches.
+  - When I'm on the `/search/:searchId` page:
+    - I can update the filters that I've put on the search.
+      - So that I can update the criteria I am searching by if my needs have changed.
+
+## Delete Searches
+- As a logged in user, I want to be able to delete any search that I've saved.
+  - When I'm on the `/user/search-alerts` page:
+    - I can click the "Edit" button to update the title of any search that I've saved.
+      - So that I can delete the searches that I am no longer using.
+
+# Favorites
+
+## Creating Favorites
+- As a logged in regular user, I want to be able to add animals to my favorites list.
+  - When I'm on the `/search` or `/animals/:id` page:
+    - I can click the 💜 button associated with the animal to add it to my favorites list.
+      - So that I can save the animals that I am considering putting in an adoption inquiry for. 
+
+## Viewing Favorites
+- As a logged in regular user, I want to be able to view the animals that are in my favorites list.
+  - When I'm on the `/user/favorites` page:
+    - I can see a list of the animals that I have added to my favorites.
+      - So that I can see the animals that I am most seriously considering and narrow down my choices before making an inquiry.
+
+## Deleting Favorites
+- As a logged in regular user, I want to be able to remove animals from my favorites list.
+  - When I'm on the `/search`, `/animals/:id`, or `/user/favorites` page:
+    - I can click the 💜 button associated with an animal I have favorited to remove it from my favorites list.
+      - So that I can remove animals that I am no longer considering putting in an inquiry for.
 
 # Animals
 
@@ -87,25 +138,6 @@
     - I can click `Delete` to permanently delete an animal that I have psoted.
       - So that I can remove animals from the site when they have been adopted 💜
 
-# Favorites
-
-## Creating Favorites
-- As a logged in regular user, I want to be able to add animals to my favorites list.
-  - When I'm on the `/search` or `/animals/:id` page:
-    - I can click the 💜 button associated with the animal to add it to my favorites list.
-      - So that I can save the animals that I am considering putting in an adoption inquiry for. 
-
-## Viewing Favorites
-- As a logged in regular user, I want to be able to view the animals that are in my favorites list.
-  - When I'm on the `/user/favorites` page:
-    - I can see a list of the animals that I have added to my favorites.
-      - So that I can see the animals that I am most seriously considering and narrow down my choices before making an inquiry.
-
-## Deleting Favorites
-- As a logged in regular user, I want to be able to remove animals from my favorites list.
-  - When I'm on the `/search`, `/animals/:id`, or `/user/favorites` page:
-    - I can click the 💜 button associated with an animal I have favorited to remove it from my favorites list.
-      - So that I can remove animals that I am no longer considering putting in an inquiry for.
 
 
 
