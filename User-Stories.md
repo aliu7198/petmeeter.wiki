@@ -43,5 +43,7 @@
       - So that I can share new animals our facility has with potential adopters. 
 
 ## Viewing Animals
-- As a logged in _or_ logged out user, I want to be able to view a selection fo the
+- As a logged in _or_ logged out user, I want to be able to view a selection of animals that are up for adoption.
+  - When I'm on the landing page:
+    - I can view 4 animals near me that are suggested based on my 
 
