@@ -10,11 +10,12 @@
 
 ## Landing Page
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/af70d235-6514-4896-bcc9-e513ba7b448b)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/685b575f-c490-4a24-bf37-911dffce917c)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/14708050-47a1-40be-acc3-9f072ffce186)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/6dcfaadc-3e23-4526-97e5-c31709ac49e0)
 
 
-## Navbar
+## Navbar - Appears on every page
 
 ### Not Logged In
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/78bae36c-e3e1-4b64-b3ca-6caace445cd6)
