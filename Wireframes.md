@@ -18,7 +18,7 @@
 ## Navbar - Appears on every page
 
 ### Not Logged In
-![image](https://github.com/aliu7198/petmeeter/assets/99924046/bcea5bb2-7469-4a48-92df-b5c1c91c02ed)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/2054279c-ad86-416e-bae9-2c8b02169f88)
 
 ### Logged in
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/64c0240a-7807-4eaa-b439-7e7d702df23f)
