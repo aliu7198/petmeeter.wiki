@@ -24,7 +24,7 @@
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/64c0240a-7807-4eaa-b439-7e7d702df23f)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/7683e2cd-dad3-4fa8-8bb4-155a25f7b4c3)
 
-## Footer
+## Footer - Appears on Every Page
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/e0892801-614d-4597-9b23-445076855125)
 
 ## Sign Up
