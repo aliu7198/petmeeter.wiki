@@ -11,18 +11,18 @@ PetMeeter, a pet adoption app, is a website for users to search for animals matc
   - Logged in users can update their contact information.
   - Logged in regular users can update their adopter profile.
 
-## 2. Animals
-  - Logged in adoption agency users can create animals that they are putting up for adoption.
-  - Logged in adoption agency users can edit and delete the animals that they put up for adoption.
-  - All users can view animals based on search criteria.
+## 2. Saved Searches
+  - Logged in regular users can create, update, and delete saved searches.
+  - Logged in regular users can view their saved searches.
 
 ## 3. Favorites
   - Logged in regular users can add and remove animals from their favorites list.
   - Logged in regular users can view the animals they have favorited.
 
-## 4. Saved Searches
-  - Logged in regular users can create, update, and delete saved searches.
-  - Logged in regular users can view their saved searches.
+## 4. Animals
+  - Logged in adoption agency users can create animals that they are putting up for adoption.
+  - Logged in adoption agency users can edit and delete the animals that they put up for adoption.
+  - All users can view animals based on search criteria.
 
 # Bonus Features
 
