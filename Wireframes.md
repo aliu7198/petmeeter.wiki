@@ -9,7 +9,7 @@
   - Footer Color: #2e0152
 
 ## Landing Page
-![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/af70d235-6514-4896-bcc9-e513ba7b448b)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/10ee3046-65bc-46c0-a3c5-f59aa6edad14)
 ![image](https://github.com/aliu7198/petmeeter/assets/99924046/685b575f-c490-4a24-bf37-911dffce917c)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/14708050-47a1-40be-acc3-9f072ffce186)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/6dcfaadc-3e23-4526-97e5-c31709ac49e0)
