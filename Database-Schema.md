@@ -1,1 +1,1 @@
-Database Schema
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/d0393603-55b9-4186-babc-f746d358b10d)
