@@ -26,11 +26,14 @@ PetMeeter, a pet adoption app, is a website for users to search for animals matc
 
 # Bonus Features
 
-## 5. Live Chat
+## 5. Google Maps API
+  - All users can see the location of different adoption agencies and use their location to find animals close to them.
+
+## 6. Live Chat
   - Logged in regular and adoption agency users can connect with each other in a live chat to discuss animals, meetups, and potential adoption.
 
-## 6. Pets
+## 7. Pets
   - Logged in regular users can add, update, and delete current pets that they have from their profile.
 
-## 7. Articles
+## 8. Articles
   - All users can view articles about different pets and their care. 
