@@ -51,6 +51,12 @@
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/cd55dfda-e636-4fcb-8cb7-bfde0dbb26d0)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/a3505aae-2dbb-4fde-aff3-e8a4ba50d34b)
 
+#### Editing a Saved Search
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/c2a511d8-c9a9-4509-a557-04ea5dc9f1df)
+
+#### Deleting a Saved Search
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/d546fe3b-b507-43ed-a71a-84d018892307)
+
 ### Search Filters and Results
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/196790b0-ad32-4f97-a502-5b9b64b2775a)
 ![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/3840d3d2-fe98-44f2-989f-2baca4e10e01)
