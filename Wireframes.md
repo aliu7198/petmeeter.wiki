@@ -1,0 +1,42 @@
+## Styling Choices
+- Font Family: sans serif
+- Colors:
+  - Main Color: #6504b5
+  - Secondary Color: #ffffff
+  - Page Background Color: #efeef1
+  - Accent Color: #b0e9f8
+  - Accent Font Color: #004c81
+  - Footer Color: #2e0152
+
+## Landing Page
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/af70d235-6514-4896-bcc9-e513ba7b448b)
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/14708050-47a1-40be-acc3-9f072ffce186)
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/6dcfaadc-3e23-4526-97e5-c31709ac49e0)
+
+
+## Navbar
+
+### Not Logged In
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/78bae36c-e3e1-4b64-b3ca-6caace445cd6)
+
+### Logged in
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/64c0240a-7807-4eaa-b439-7e7d702df23f)
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/7683e2cd-dad3-4fa8-8bb4-155a25f7b4c3)
+
+## Footer
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/e0892801-614d-4597-9b23-445076855125)
+
+## Saved Searches
+
+### Saved Searches Page
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/cd55dfda-e636-4fcb-8cb7-bfde0dbb26d0)
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/a3505aae-2dbb-4fde-aff3-e8a4ba50d34b)
+
+### Search Filters and Results
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/196790b0-ad32-4f97-a502-5b9b64b2775a)
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/3840d3d2-fe98-44f2-989f-2baca4e10e01)
+
+## Favorites
+![image](https://github.com/aliu7198/petfinder-clone/assets/99924046/7e500288-c3f7-49f9-92a3-33cbb4354c24)
+
+
