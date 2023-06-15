@@ -48,10 +48,18 @@
 
 ## Animals
 
+## Animals Results
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/51675a1c-82b2-4c68-a223-c72816f5539a)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/4052fb49-27aa-4b76-8118-407706bb240c)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/078e1d81-be9f-4add-84c8-0f7aa28b12b2)
+
 ### Animal Details Page
 ![image](https://github.com/aliu7198/petmeeter/assets/99924046/f214f991-441a-432c-942b-fda798fb0ecf)
 ![image](https://github.com/aliu7198/petmeeter/assets/99924046/7f247d4a-0f1f-4d23-bbf2-d68351a8fc7f)
 ![image](https://github.com/aliu7198/petmeeter/assets/99924046/3e4da8ee-e97f-422c-b49f-2866979fdf62)
+
+## Favorites
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/5dd92791-9168-48af-8201-fa4fb81cb30a)
 
 ## Saved Searches
 
@@ -64,13 +72,3 @@
 
 #### Deleting a Saved Search
 ![image](https://github.com/aliu7198/petmeeter/assets/99924046/8e1be69f-4085-4fbe-95da-06f713202836)
-
-### Search Filters and Results
-![image](https://github.com/aliu7198/petmeeter/assets/99924046/51675a1c-82b2-4c68-a223-c72816f5539a)
-![image](https://github.com/aliu7198/petmeeter/assets/99924046/4052fb49-27aa-4b76-8118-407706bb240c)
-![image](https://github.com/aliu7198/petmeeter/assets/99924046/078e1d81-be9f-4add-84c8-0f7aa28b12b2)
-
-## Favorites
-![image](https://github.com/aliu7198/petmeeter/assets/99924046/5dd92791-9168-48af-8201-fa4fb81cb30a)
-
-
