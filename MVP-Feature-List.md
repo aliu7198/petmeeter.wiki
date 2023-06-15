@@ -1,6 +1,6 @@
 # MVP Feature List
 
-PetMeeter, a pet adoption app, is a website for users to search for animals matching their home's needs, connect with adoption agencies, and ultimately find a cute animal companion to adopt into their families and hearts. It is also a website for adoption agencies to post animals that they have up for adoption, connect with potential adopters, and find the best match to place each adorable animal into its fur-ever home. 💜
+PetMeeter, a pet adoption app, is a website where users can post animals that they are rehoming, search for animals matching their home's needs, connect with other users regarding potential adoptions, and ultimately find a cute animal companion to bring into their families and hearts. 💜
 
 ## 0. New account creation, log in, log out, and guest/demo login
   - Users can sign up, log in, and log out.
@@ -9,22 +9,22 @@ PetMeeter, a pet adoption app, is a website for users to search for animals matc
   - Logged in users are directed to the landing page where they have access to all features.
   - Logged out users are directed to the landing page where they have access to limited features and can log in again.
 
-## 1. Saved Searches - CAPSTONE
-  - Logged in regular users can create, update, and delete saved searches.
-  - Logged in regular users can view their saved searches.
+## 1. Animals - CAPSTONE
+  - Logged in users can create animals that they are putting up for adoption.
+  - Logged in users can edit and delete the animals that they put up for adoption.
+  - All users can view animals based on search criteria.
 
 ## 2. Favorites - CAPSTONE
   - Logged in regular users can add and remove animals from their favorites list.
   - Logged in regular users can view the animals they have favorited.
 
-## 3. Animals
-  - Logged in adoption agency users can create animals that they are putting up for adoption.
-  - Logged in adoption agency users can edit and delete the animals that they put up for adoption.
-  - All users can view animals based on search criteria.
-
-## 4. User Profile
+## 3. User Profile
   - Logged in users can update their contact information.
   - Logged in regular users can update their adopter profile.
+
+## 4. Saved Searches
+  - Logged in regular users can create, update, and delete saved searches.
+  - Logged in regular users can view their saved searches.
 
 # Bonus Features
 
