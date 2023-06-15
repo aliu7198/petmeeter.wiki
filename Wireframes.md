@@ -46,6 +46,13 @@
 ### With Errors:
 ![image](https://github.com/aliu7198/petmeeter/assets/99924046/64f7b680-abbd-49fc-8f7d-d191f8203b80)
 
+## Animals
+
+### Animal Details Page
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/f214f991-441a-432c-942b-fda798fb0ecf)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/7f247d4a-0f1f-4d23-bbf2-d68351a8fc7f)
+![image](https://github.com/aliu7198/petmeeter/assets/99924046/3e4da8ee-e97f-422c-b49f-2866979fdf62)
+
 ## Saved Searches
 
 ### Saved Searches Page
