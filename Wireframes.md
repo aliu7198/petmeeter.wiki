@@ -1,5 +1,5 @@
 ## Styling Choices
-- Font Family: sans serif
+- Font Family: sans serif (TBD)
 - Colors:
   - Main Color: #6504b5
   - Secondary Color: #ffffff
