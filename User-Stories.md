@@ -3,7 +3,7 @@
 ## Sign Up
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   - When I'm on the `/signup` page:
-    - I would like to be able to enter my first & last name, email, password, and whether I am an adopter or an adoption agency on a clearly laid out form.
+    - I would like to be able to enter my first & last name, email, and password on a clearly laid out form.
     - I would like the website to log me in upon successful completion of the sign-up form.
       - So that I can seamlessly access the site's functionality.
   - When I enter invalid data on the sign-up form:
@@ -33,7 +33,7 @@
   - I would like to be able to update my user info via the `/user/profile` page - first and last name/organization name, phone number, country, street address, city, state, and zip code.
     - So that I can keep my contact information up to date.
   - I would like to be able to update my adopter profile via the `/user/profile/edit` page with a desired pet and its attributes, as well as my own home conditions.
-    - So that I can filter searches by my needs and let adoption agencies know what I am looking for and the conditions of my home so that they can find the best match for me.
+    - So that I can filter searches by my needs and let other users know what I am looking for and the conditions of my home so that they can find the best match for me.
 
 ## Log Out
 
